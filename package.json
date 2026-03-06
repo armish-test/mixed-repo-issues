@@ -1,0 +1,11 @@
+{
+  "name": "mixed-repo-issues",
+  "version": "1.0.0",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.0",
+    "bcrypt": "^5.1.0",
+    "node-sass": "^9.0.0",
+    "totally-obscure-pkg-xyz": "^1.0.0"
+  }
+}
